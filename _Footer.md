@@ -1,5 +1,3 @@
-# Jardim de Chuva
-
 Projeto de **IoT para monitoramento ambiental** em Paranaguá/PR. Nós sensores baseados em ESP32 coletam dados em campo, publicam via MQTT e os disponibilizam através de uma API REST.
 
 > Ambiente costeiro (alta umidade e maresia) — a proteção do hardware é uma preocupação transversal do projeto.
