@@ -1,9 +1,3 @@
----
-sensor: PH4502C
-grandeza: pH
-unidade: pH (0–14)
-status: teste
----
 
 # pHmetro (PH4502C) — Sensor de pH
 

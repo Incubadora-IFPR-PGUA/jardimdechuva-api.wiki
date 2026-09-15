@@ -1,9 +1,3 @@
----
-sensor: TEMT6000
-grandeza: Luminosidade
-unidade: lux (aprox.) / valor analógico bruto
-status: producao
----
 
 # TEMT6000 — Sensor de Luminosidade
 

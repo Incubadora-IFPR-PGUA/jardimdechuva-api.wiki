@@ -1,9 +1,3 @@
----
-sensor: FD10
-grandeza: Nível de água / Chuva
-unidade: valor analógico bruto (0–4095)
-status: teste
----
 
 # FD10 — Sensor de Nível de Água e Chuva
 

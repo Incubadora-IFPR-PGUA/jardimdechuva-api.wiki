@@ -1,9 +1,3 @@
----
-sensor: DHT22
-grandeza: Temperatura e Umidade
-unidade: °C / %UR
-status: teste
----
 
 # DHT22 — Sensor de Temperatura e Umidade
 
