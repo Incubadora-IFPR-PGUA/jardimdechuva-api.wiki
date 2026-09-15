@@ -6,10 +6,10 @@ Documentação técnica dos nós sensores do projeto. Cada sensor tem uma ficha 
 
 | Sensor | Grandeza | Interface | Status | Ficha |
 |--------|----------|-----------|--------|-------|
-| TEMT6000 | Luminosidade | Analógica | ✅ Produção | [temt6000](temt6000.md) |
-| FD10 | Nível de água / Chuva | Analógica | 🧪 Em teste | [fd10](fd10.md) |
-| DHT22 | Temperatura e Umidade | Digital (1 fio) | 🧪 Em teste | [dht22](dht22.md) |
-| pHmetro (PH4502C) | pH | Analógica (via ADS1115) | 🧪 Em teste | [phmetro](phmetro.md) |
+| TEMT6000 | Luminosidade | Analógica | ✅ Produção | [temt6000](Sensor-temt6000) |
+| FD10 | Nível de água / Chuva | Analógica | 🧪 Em teste | [fd10](Sensor-fd10) |
+| DHT22 | Temperatura e Umidade | Digital (1 fio) | 🧪 Em teste | [dht22](Sensor-dht22) |
+| pHmetro (PH4502C) | pH | Analógica (via ADS1115) | 🧪 Em teste | [phmetro](Sensor-phmetro) |
 
 **Legenda de status:** ✅ Produção · 🧪 Em teste · 📋 Planejado
 
